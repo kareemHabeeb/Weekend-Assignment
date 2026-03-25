@@ -1,0 +1,79 @@
+.asana{
+    width: 100%;
+    height: 180vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.asanawrapper{
+     width: 90%;
+    height: 100%;
+    display: flex;
+    gap: 70px;
+   flex-direction: column;
+}
+
+.asanaHead{
+    width: 100%;
+    height: 20%;
+    font-size: 50px;
+    display: flex;
+    align-items: end;
+}
+
+.asanacards{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+
+.propcard{
+    width: 23%;
+    height: 60%;
+    background: white;
+    border: 1px solid rgb(211, 209, 209);
+    display: flex;
+
+    flex-direction: column;
+   padding: 20px 10px;
+   gap: 20px;
+   border-radius: 18px;
+}
+
+.cardimg{
+    width: 50%;
+    height: 30%;
+    object-fit: contain;
+}
+
+.cardtitle{
+    width: 100%;
+    height: 20%;
+    font-size: 30px;
+    font-weight: lighter;
+    display: flex;
+    align-items: end;
+}
+
+.cardcomment{
+    width: 100%;
+    height: 25%;
+    font-size: 15px;
+    font-weight: lighter;
+    display: flex;
+}
+
+.cardpush{
+    width: 100%;
+    height: 25%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: 22px;
+}
+

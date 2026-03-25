@@ -1,0 +1,197 @@
+.platform{
+    width: 100%;
+    height: 140vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @media (max-width: 700px) {
+        width: 100%;
+        height: 140vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.platHolder{
+    width: 90%;
+    height: 100%;
+    display: flex;
+   flex-direction: column;
+   gap: 20px;
+
+    @media (max-width: 700px) {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    }
+}
+
+.platHeader{
+    width: 100%;
+    height: 20%;
+    font-size: 50px;
+    margin-top: 70px;
+    
+
+    @media (max-width: 700px) {
+    width: 100%;
+    height: 20%;
+    font-size: 50px;
+    margin-top: 70px;
+
+    }
+}
+
+.platBelow{
+    width: 100%;
+    height: 80%;
+    border: 1px solid rgb(209, 207, 207);
+    border-radius: 20px;
+
+    
+    @media (max-width: 700px) {
+    
+    width: 100%;
+    height: 80%;
+    border: 1px solid rgb(209, 207, 207);
+    border-radius: 20px;
+
+    }
+}
+
+.platTop{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding-left: 40px;
+
+@media (max-width: 700px) {
+    
+    width: 100%;
+    height: 20%;
+    display: none;
+    gap: 30px;
+    align-items: center;
+    padding-left: 40px;
+
+    }
+
+}
+
+.bt1{
+    width: 15%;
+    height: 50%;
+    display: flex;
+    border: none;
+    font-size: 25px;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+    background: #FFEAEC;
+    color: #690031;
+}
+
+.bt2{
+    width: 15%;
+    height: 50%;
+    display: flex;
+    border: none;
+    font-size: 25px;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.smallbtn{
+    width: 8%;
+    height: 50%;
+    display: flex;
+    background: #F0F0F0;
+    font-size: 25px;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.bt3{
+    width: 15%;
+    height: 50%;
+    display: flex;
+    border: none;
+    font-size: 25px;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.platDown{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+
+    @media (max-width: 700px) {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: column  ;
+    align-items: center;
+    justify-content: space-around;
+    }
+}
+
+.platLeft{
+    width: 45%;
+    height: 90%;
+    display: flex;
+    
+}
+
+.platright{
+    width: 45%;
+    height: 90%;    
+    display: flex;
+    flex-direction: column;
+
+    h1{
+    width: 100%;
+    height: 20%;
+    font-size: 40px;
+    font-weight: lighter;
+    display: flex;
+    align-items: end;
+    }
+
+    span{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 40px;
+    font-size: 20px;
+    font-weight: lighter;
+    }
+
+    button{
+        width: 30%;
+        height: 12%;
+        font-size: 22px;
+        border-radius: 40px;
+        border: none ;
+    }
+}
+

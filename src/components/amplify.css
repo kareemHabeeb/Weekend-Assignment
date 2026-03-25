@@ -1,0 +1,36 @@
+.amplify{
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    background: #CBEFFF;
+    align-items: center;
+    justify-content: center;
+}
+
+.amplifywrapper{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+}
+
+.amplifyhead{
+    width: 100%;
+    height: 20%;
+    font-size: 60px;
+    display: flex;
+    align-items: end;
+    color: #222875;
+}
+
+.amplifyimages{
+    width: 100%;
+    height: 70%;
+    font-size: 60px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+

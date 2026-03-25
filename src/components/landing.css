@@ -1,0 +1,198 @@
+.wrapper{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @media (max-width: 700px) {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }
+}
+
+.semiWrapper{
+     width: 90%;
+    height: 100vh;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+
+
+        @media (max-width: 700px) {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+         flex-direction: column;
+
+    }
+}
+
+.navBar{
+    width: 100%;
+    height: 10%;
+    display: flex;
+
+        @media (max-width: 700px) {
+        width: 100%;
+        height: 10%;
+        
+
+    }
+}
+
+.navLeft{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    font-weight: bold;
+    gap: 20px;
+    align-items: center;
+    color: rgb(109, 109, 109);
+
+     @media (max-width: 700px) {
+        width: 100%;
+        height: 100%;
+        font-size: 11px;
+        font-weight: bold;
+        color: #000;
+        
+
+    }
+}
+
+    .logo{
+        width: 15%;
+        height: 100%;
+        color: #690031;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        
+
+
+        img{
+            width: 30%;
+            height: 100%;
+            object-fit: contain ;
+        }
+    }
+
+
+.navRight{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: end;
+    font-weight: bold;
+    color: rgb(109, 109, 109);
+
+     @media (max-width: 700px) {
+        display: none;
+        
+
+    }
+
+}
+
+    .navbtn{
+        width: 20%;
+        height: 60%;
+        background: #000;
+        border-radius: 30px;
+        color: white;
+        border: none;
+        font-size: 15px;
+        font-weight: bold;
+    }
+
+
+.landholder{
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+     @media (max-width: 700px) {
+        width: 100%;
+        height: 90%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.landTextUp{
+    font-size: 60px;
+    text-align: center;
+}
+
+.landTextDown{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+     @media (max-width: 700px) {
+       display: none;
+        
+
+    }
+}
+
+.landbtn{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+     @media (max-width: 700px) {
+        width: 100%;
+        height: 20%;
+    }
+}
+
+    .landbtn1{
+    font-size: 30px;
+    width: 25%;
+    height: 70%;
+    border-radius: 40px;
+    background: #000;
+    border: none;
+    color: white;
+    font-weight: bold;
+
+     @media (max-width: 700px) {
+        width: 40%;
+        height: 70%;
+        font-size: 20px;
+    }
+    }
+
+    .landbtn2{
+    font-size: 30px;
+    width: 25%;
+    height: 70%;
+    border-radius: 40px;
+    background: white;
+    border: 1px solid black;
+    font-weight: bold;
+
+     @media (max-width: 700px) {
+        width: 40%;
+        height: 70%;
+        font-size: 20px;
+    }
+    }
